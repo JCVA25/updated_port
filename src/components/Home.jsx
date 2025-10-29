@@ -421,7 +421,7 @@ const Home = () => {
   };
 
   const handleDownloadCV = (e) => {
-    // Check if file exists before download
+
     fetch('/JohnCarlo-CV.pdf')
       .then(response => {
         if (response.status === 404) {
